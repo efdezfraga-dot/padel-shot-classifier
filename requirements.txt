@@ -1,0 +1,24 @@
+# --- Vision / Pose ---
+ultralytics>=8.2.0        # YOLOv8 / YOLO11 detección + pose (incluye tracking ByteTrack)
+opencv-python>=4.9.0
+lap>=0.5.12               # asignación lineal, requerido por ByteTrack
+
+# --- Deep Learning ---
+# NOTA: si tienes GPU NVIDIA, instala PyTorch con CUDA ANTES que el resto:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch>=2.2.0
+torchvision>=0.17.0
+
+# --- Datos / Ciencia ---
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.4.0
+
+# --- Utilidades ---
+pyyaml>=6.0
+tqdm>=4.66.0
+matplotlib>=3.8.0
+tensorboard>=2.16.0
+
+# --- Notebooks (opcional) ---
+jupyter>=1.0.0

@@ -1,0 +1,63 @@
+# Configuración central del proyecto Padel Shot Classifier
+
+# --- Clases de golpe (taxonomía de ETIQUETADO, mecánica corporal) ---
+# El orden importa: define el atajo de teclado en label_shots.py (1-0).
+# Se etiqueta con esta granularidad completa; el merge se aplica al entrenar.
+classes:
+  - drive
+  - reves
+  - bandeja
+  - vibora
+  - remate
+  - saque
+  - salida_drive
+  - salida_reves
+  - volea_drive
+  - volea_reves
+
+# --- Fusión de clases para el MODELO (reversible, no toca las etiquetas) ---
+# bandeja y víbora son los dos aéreos que más se confunden (misma mecánica);
+# se colapsan en una sola clase al cargar los datos de entrenamiento.
+class_merge:
+  bandeja: vibora
+
+# --- Extracción de pose ---
+pose:
+  model: yolov8m-pose.pt      # m validado con jugadores del fondo (n fallaba)
+  conf_threshold: 0.3         # bajo para recuperar el fondo; la ROI filtra el ruido
+  imgsz: 1280                 # resolución de inferencia (1920 si el fondo falla)
+  device: null                # null = auto (cuda si está disponible, si no cpu)
+
+# --- Secuencias ---
+sequence:
+  target_fps: 25              # TODO el dataset se remuestrea a esta tasa (30->25, etc.)
+  pre_frames: 30              # frames antes del impacto (a target_fps) ~1.2 s
+  post_frames: 14             # frames después del impacto ~0.6 s  (T = 45)
+  num_keypoints: 17           # esqueleto COCO
+  features_per_kp: 3          # x, y, confianza
+  max_missing_ratio: 0.4      # descartar secuencias con más huecos que esto
+
+# --- Split por vídeo/partido (nunca por golpe: evita fuga de datos) ---
+split:
+  train: [video1, video4, video5, video10, video11, video12]
+  val: [video2]
+  test: [video6]
+
+# --- Entrenamiento ---
+training:
+  batch_size: 32
+  epochs: 100
+  lr: 0.001
+  weight_decay: 0.0001
+  early_stopping_patience: 15
+  # las anotaciones "dudosa" solo entran en train, nunca en val/test
+  exclude_dudosa_from_eval: true
+
+# --- Rutas ---
+paths:
+  raw_videos: data/raw
+  clips: data/clips
+  keypoints: data/keypoints
+  labels: data/labels
+  checkpoints: models/checkpoints
+  outputs: outputs

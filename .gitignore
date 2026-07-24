@@ -1,0 +1,50 @@
+# Entornos
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Datos y modelos pesados (no versionar en git)
+data/raw/*
+data/clips/*
+data/keypoints/*
+data/_originals/*
+data/streams/*
+models/checkpoints/*
+outputs/*
+!data/raw/.gitkeep
+!data/clips/.gitkeep
+!data/keypoints/.gitkeep
+!models/checkpoints/.gitkeep
+!outputs/.gitkeep
+
+# Vídeos y datos serializados (por tamaño y por licencia del material fuente)
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.pkl
+*.npz
+*.npy
+
+# Pesos preentrenados descargados por ultralytics
+*.pt
+
+# Logs
+runs/
+logs/
+*.log
+
+# Herramientas locales
+.claude/
+
+# IDE / SO
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
