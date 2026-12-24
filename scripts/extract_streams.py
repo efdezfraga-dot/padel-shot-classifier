@@ -81,7 +81,7 @@ def extract_video(video_path, model, cfg, imgsz, conf, device, out_dir):
 
     frame_store, anchors, _, _ = collect_detections(
         model, video_path, roi, imgsz, conf, device, None, spans=spans)
-    slot_store = build_slot_store(frame_store, anchors, y_mid, x_mid)
+    slot_store, _ = build_slot_store(frame_store, anchors, y_mid, x_mid)
 
     # impactos por slot
     imp_by_slot = {}
