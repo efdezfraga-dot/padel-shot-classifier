@@ -10,7 +10,8 @@ normalizados al modelo temporal:
   comparables).
 - Augmentación (solo train):
     * flip horizontal: espeja coordenadas e intercambia keypoints
-      izquierda/derecha Y la etiqueta (drive <-> reves, etc.)
+      izquierda/derecha. La etiqueta NO cambia: el drive de un diestro
+      espejado es el drive de un zurdo, no un revés
     * desplazamiento temporal aleatorio (±3 frames, borde replicado)
     * jitter gaussiano sobre las coordenadas normalizadas
 - El canal de confianza se conserva: 0 marca frames interpolados y el
@@ -107,20 +108,6 @@ def flip_sequence(seq: np.ndarray) -> np.ndarray:
     return flipped
 
 
-def build_flip_map(classes: list) -> dict:
-    """Etiqueta resultante al espejar: drive <-> reves (y variantes)."""
-    mapping = {}
-    for c in classes:
-        if "drive" in c:
-            target = c.replace("drive", "reves")
-        elif "reves" in c:
-            target = c.replace("reves", "drive")
-        else:
-            target = c
-        mapping[c] = target if target in classes else c
-    return mapping
-
-
 class ShotDataset(Dataset):
     """Sirve (T, 17*3) float32 + índice de clase."""
 
@@ -135,7 +122,6 @@ class ShotDataset(Dataset):
         self.entries = entries
         self.classes = list(classes)
         self.class_to_idx = {c: i for i, c in enumerate(self.classes)}
-        self.flip_map = build_flip_map(self.classes)
         self.augment = augment
         self.jitter_std = jitter_std
         self.max_shift = max_shift
@@ -157,7 +143,6 @@ class ShotDataset(Dataset):
         if self.augment:
             if self.rng.random() < 0.5:
                 seq = flip_sequence(seq)
-                label = self.flip_map[label]
             shift = int(self.rng.integers(-self.max_shift,
                                           self.max_shift + 1))
             if shift != 0:
