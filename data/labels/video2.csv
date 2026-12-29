@@ -6,12 +6,14 @@ video2.mp4,80,reves,near_right,alta
 video2.mp4,100,volea_reves,far_left,alta
 video2.mp4,119,reves,near_left,alta
 video2.mp4,155,remate,far_right,alta
+video2.mp4,201,reves,near_right,alta
 video2.mp4,249,remate,far_right,alta
 video2.mp4,470,saque,far_left,alta
 video2.mp4,497,reves,near_left,alta
 video2.mp4,548,remate,far_left,alta
 video2.mp4,696,saque,far_left,alta
 video2.mp4,722,drive,near_right,alta
+video2.mp4,741,volea_reves,far_right,alta
 video2.mp4,775,volea_reves,near_right,alta
 video2.mp4,809,salida_drive,far_right,alta
 video2.mp4,846,vibora,near_right,alta
@@ -81,6 +83,8 @@ video2.mp4,3455,salida_drive,near_right,alta
 video2.mp4,3501,vibora,far_left,alta
 video2.mp4,3514,volea_reves,near_right,alta
 video2.mp4,3535,volea_drive,far_left,alta
+video2.mp4,3546,volea_reves,near_right,alta
+video2.mp4,3566,remate,far_left,alta
 video2.mp4,3779,saque,far_left,alta
 video2.mp4,3810,reves,near_right,alta
 video2.mp4,3855,vibora,far_left,alta
@@ -89,6 +93,7 @@ video2.mp4,3935,remate,far_right,alta
 video2.mp4,4242,saque,far_left,alta
 video2.mp4,4276,drive,near_right,alta
 video2.mp4,4322,remate,far_right,alta
+video2.mp4,4358,salida_reves,near_left,alta
 video2.mp4,4404,reves,far_right,alta
 video2.mp4,4725,saque,far_left,alta
 video2.mp4,4755,reves,near_right,alta
@@ -110,6 +115,7 @@ video2.mp4,5273,salida_reves,near_left,alta
 video2.mp4,5304,bandeja,far_left,alta
 video2.mp4,5334,reves,near_right,alta
 video2.mp4,5346,volea_reves,far_right,alta
+video2.mp4,5375,salida_drive,near_right,alta
 video2.mp4,5426,vibora,far_left,alta
 video2.mp4,5450,drive,near_right,alta
 video2.mp4,5467,volea_reves,far_left,alta
@@ -121,6 +127,7 @@ video2.mp4,5655,salida_drive,near_left,alta
 video2.mp4,5676,volea_drive,far_right,alta
 video2.mp4,5690,volea_drive,near_right,alta
 video2.mp4,5712,volea_drive,far_right,alta
+video2.mp4,5744,salida_drive,near_right,alta
 video2.mp4,5785,remate,far_right,alta
 video2.mp4,6180,saque,far_left,alta
 video2.mp4,6209,drive,near_left,alta
@@ -137,6 +144,7 @@ video2.mp4,6656,volea_reves,near_left,alta
 video2.mp4,6673,drive,far_left,alta
 video2.mp4,6691,volea_drive,near_right,alta
 video2.mp4,6704,reves,far_left,alta
+video2.mp4,6737,remate,near_left,alta
 video2.mp4,6783,salida_reves,far_right,alta
 video2.mp4,6837,remate,near_left,alta
 video2.mp4,7148,saque,near_left,alta
@@ -191,6 +199,7 @@ video2.mp4,9149,salida_drive,far_left,alta
 video2.mp4,9163,volea_drive,near_left,alta
 video2.mp4,9176,volea_drive,far_right,alta
 video2.mp4,9193,volea_drive,near_left,dudosa
+video2.mp4,9218,salida_drive,far_right,alta
 video2.mp4,9250,remate,near_left,alta
 video2.mp4,9625,saque,near_left,alta
 video2.mp4,9651,reves,far_right,alta
@@ -209,6 +218,8 @@ video2.mp4,10337,reves,near_right,alta
 video2.mp4,10376,bandeja,far_right,alta
 video2.mp4,10389,volea_drive,near_left,alta
 video2.mp4,10405,volea_drive,far_right,alta
+video2.mp4,10441,vibora,near_left,alta
+video2.mp4,10483,salida_drive,far_right,alta
 video2.mp4,10537,vibora,near_left,alta
 video2.mp4,10840,saque,far_left,alta
 video2.mp4,10874,reves,near_left,alta
@@ -221,6 +232,7 @@ video2.mp4,11049,reves,near_left,alta
 video2.mp4,11081,vibora,far_left,alta
 video2.mp4,11098,reves,near_right,alta
 video2.mp4,11117,salida_reves,far_right,alta
+video2.mp4,11149,drive,near_left,alta
 video2.mp4,11201,remate,far_right,alta
 video2.mp4,11533,saque,far_left,alta
 video2.mp4,11561,reves,near_right,alta
@@ -230,6 +242,7 @@ video2.mp4,11702,vibora,far_right,alta
 video2.mp4,11728,drive,near_left,alta
 video2.mp4,11749,volea_reves,far_right,alta
 video2.mp4,11761,volea_reves,near_right,alta
+video2.mp4,11800,salida_reves,far_left,alta
 video2.mp4,11829,remate,near_left,alta
 video2.mp4,12132,saque,far_left,alta
 video2.mp4,12165,drive,near_right,alta
@@ -255,6 +268,7 @@ video2.mp4,12986,vibora,far_left,alta
 video2.mp4,13024,salida_drive,near_right,alta
 video2.mp4,13070,vibora,far_left,alta
 video2.mp4,13085,volea_reves,near_right,alta
+video2.mp4,13113,drive,far_left,alta
 video2.mp4,13157,vibora,near_right,alta
 video2.mp4,13191,salida_drive,far_left,alta
 video2.mp4,13266,salida_drive,near_right,alta
@@ -270,7 +284,7 @@ video2.mp4,13801,salida_drive,far_left,alta
 video2.mp4,13872,salida_drive,near_left,alta
 video2.mp4,13890,volea_reves,far_right,alta
 video2.mp4,13924,reves,near_left,alta
-video2.mp4,13967,remate,near_left,alta
+video2.mp4,13967,remate,far_right,alta
 video2.mp4,14291,saque,near_left,alta
 video2.mp4,14323,drive,far_left,alta
 video2.mp4,14363,bandeja,near_left,alta
@@ -284,6 +298,7 @@ video2.mp4,14678,volea_reves,near_right,alta
 video2.mp4,14700,drive,far_left,alta
 video2.mp4,14749,vibora,near_right,alta
 video2.mp4,14765,volea_drive,far_right,alta
+video2.mp4,14796,salida_drive,near_right,alta
 video2.mp4,14835,remate,far_right,alta
 video2.mp4,14966,saque,near_left,alta
 video2.mp4,14992,reves,far_right,alta
@@ -328,6 +343,7 @@ video2.mp4,16618,remate,near_left,alta
 video2.mp4,16765,saque,near_right,alta
 video2.mp4,16803,salida_drive,far_right,alta
 video2.mp4,16869,salida_drive,near_left,alta
+video2.mp4,16907,salida_drive,far_right,alta
 video2.mp4,16939,remate,near_left,alta
 video2.mp4,17127,saque,far_left,alta
 video2.mp4,17153,drive,near_left,alta
@@ -361,6 +377,7 @@ video2.mp4,18100,vibora,near_right,alta
 video2.mp4,18288,saque,far_right,alta
 video2.mp4,18319,reves,near_left,alta
 video2.mp4,18362,vibora,far_left,alta
+video2.mp4,18398,salida_drive,near_left,alta
 video2.mp4,18444,vibora,far_left,alta
 video2.mp4,18455,reves,near_right,alta
 video2.mp4,18490,drive,far_left,alta
@@ -383,6 +400,7 @@ video2.mp4,19784,saque,far_right,alta
 video2.mp4,19813,drive,near_right,alta
 video2.mp4,19879,remate,far_right,alta
 video2.mp4,19890,drive,near_left,alta
+video2.mp4,19918,volea_drive,far_right,alta
 video2.mp4,19953,drive,near_right,alta
 video2.mp4,19977,volea_reves,far_left,alta
 video2.mp4,20013,salida_drive,near_left,alta

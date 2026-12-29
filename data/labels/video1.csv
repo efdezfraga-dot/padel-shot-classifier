@@ -6,7 +6,8 @@ video1.mp4,205,saque,far_left,alta
 video1.mp4,240,drive,near_right,alta
 video1.mp4,260,volea_reves,far_left,alta
 video1.mp4,302,salida_reves,near_left,alta
-video1.mp4,351,remate,far_left,alta
+video1.mp4,350,remate,far_left,alta
+video1.mp4,366,reves,near_left,alta
 video1.mp4,404,remate,far_right,alta
 video1.mp4,434,reves,near_left,alta
 video1.mp4,527,salida_drive,far_left,alta
@@ -26,6 +27,7 @@ video1.mp4,1260,salida_drive,near_left,alta
 video1.mp4,1281,volea_reves,far_right,alta
 video1.mp4,1301,volea_drive,near_left,alta
 video1.mp4,1317,volea_drive,far_right,alta
+video1.mp4,1328,volea_reves,near_right,alta
 video1.mp4,1353,volea_drive,far_left,alta
 video1.mp4,1364,volea_drive,near_right,alta
 video1.mp4,1469,saque,far_left,alta
@@ -69,6 +71,8 @@ video1.mp4,3253,reves,far_right,alta
 video1.mp4,3272,volea_drive,near_left,alta
 video1.mp4,3315,salida_drive,far_right,alta
 video1.mp4,3366,remate,near_left,alta
+video1.mp4,3426,salida_reves,far_right,alta
+video1.mp4,3485,drive,near_left,alta
 video1.mp4,3505,volea_drive,far_left,alta
 video1.mp4,3628,drive,far_right,alta
 video1.mp4,3681,remate,near_right,alta
